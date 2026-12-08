@@ -10,4 +10,5 @@ Hello! I am learning Git and GitHub.
 - Version control
 - Repository
 - Commits
-  
+- Learning GitHub online
+
